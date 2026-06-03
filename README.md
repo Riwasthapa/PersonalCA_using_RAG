@@ -209,3 +209,27 @@ The generated responses should not be considered professional tax, legal, or fin
 **Riwas Thapa**
 
 Aspiring AI Engineer focused on Retrieval-Augmented Generation (RAG), Machine Learning, and AI-powered applications.
+
+
+## Current Capabilities
+
+- PDF ingestion
+- Text chunking
+- Embedding generation
+- ChromaDB vector storage
+- Semantic retrieval
+- Gemini-powered answer generation
+- Environment-based configuration
+
+## Future Enhancements
+
+- Streamlit-based chat interface
+- Multi-document knowledge base support
+- Source citations with page-level references
+- Tax calculator for automated tax estimation
+- FastAPI backend for production deployment
+- Hybrid search (BM25 + Vector Search)
+- Retrieval reranking for improved answer quality
+- Fine-tuning a domain-specific tax model
+- User authentication and chat history
+- Deployment on cloud platforms such as Render or AWS
